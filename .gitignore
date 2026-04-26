@@ -1,2 +1,7 @@
 # Claude Code — local/personal config (bypass permissions etc.)
 .claude/settings.local.json
+
+# Stockfish engine — vendored locally, bundled at build time via Tauri sidecar.
+# Not committed because the .exe exceeds GitHub's 100 MB single-file limit
+# and the source release adds ~111 MB total of vendor noise.
+stockfish/
